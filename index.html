@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14100b">
+  <meta name="description" content="مشاهیر — طلا در نورِ کهربا. زرگری دست‌ساز، اهواز.">
+  <title>مشاهیر | طلا در نورِ کهربا</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,300;1,9..144,400&family=Space+Mono:wght@400;700&family=Vazirmatn:wght@200;300;400;500;700;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- light leak -->
+  <div class="light-leak" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- loader -->
+  <div class="loader" id="loader" aria-label="در حال بارگذاری">
+    <div class="loader-aperture" aria-hidden="true">
+      <span></span><span></span><span></span>
+      <span></span><span></span><span></span>
+    </div>
+    <span class="loader-text">LOADING FILM · 400 ISO</span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#">
+      <span class="brand-mark" aria-hidden="true">◉</span>
+      <span class="brand-text">مشاهیر</span>
+      <span class="brand-roll">ROLL ۰۱ · ۳۵mm</span>
+    </a>
+
+    <nav>
+      <a href="#collection">مجموعه</a>
+      <a href="#story">دارک‌روم</a>
+      <a href="#find">پیدا کن</a>
+    </nav>
+
+    <a class="header-cta" href="https://www.instagram.com/mashahirgold/"
+       target="_blank" rel="noopener noreferrer">
+      INSTAGRAM <span aria-hidden="true">↗</span>
+    </a>
+  </header>
+
+  <main>
+    <!-- ============================================
+         HERO — Darkroom / Camera body
+         ============================================ -->
+    <section class="hero">
+      <div class="hero-top">
+        <span class="meta">KODAK 400 · ISO 400 · 35MM</span>
+        <span class="meta meta-time" id="persian-clock">…</span>
+        <span class="meta">AHVAZ · IRAN</span>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">
+            <i aria-hidden="true"></i>
+            زرگری دست‌ساز · اهواز
+          </span>
+
+          <h1 class="hero-title">
+            <span class="line">طلا،</span>
+            <span class="line">در <em>نورِ</em></span>
+            <span class="line line-stamp">کهربا.</span>
+          </h1>
+
+          <p class="hero-lede">
+            مثل یک نگاتیو که کم‌کم در دارک‌روم ظاهر می‌شود؛
+            هر قطعه‌ی مشاهیر، آرام، دقیق و ماندگار.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-amber" href="#collection">
+              دیدن رول <span aria-hidden="true">↓</span>
+            </a>
+            <a class="btn btn-outline" href="#story">ورق زدن</a>
+          </div>
+
+          <div class="hero-specs">
+            <div><b>۱۸</b><span>عیار</span></div>
+            <div><b>۱۰۰٪</b><span>دست‌ساز</span></div>
+            <div><b>∞</b><span>سفارشی</span></div>
+          </div>
+        </div>
+
+        <figure class="hero-film">
+          <div class="film-frame">
+            <span class="frame-no">FRAME 01A</span>
+
+            <div class="film-image">
+              <img src="Logo1.png" alt="نشانه‌ی مشاهیر"
+                   onerror="this.style.opacity='0'">
+              <span class="date-stamp">'۲۵ ۱۲ ۰۷</span>
+            </div>
+
+            <span class="sprocket sprocket-top" aria-hidden="true"></span>
+            <span class="sprocket sprocket-bottom" aria-hidden="true"></span>
+          </div>
+
+          <figcaption class="hero-caption">
+            <span>◉ AHVAZ · GOLESTAN</span>
+            <span>f/1.8 · 1/125</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="hero-bottom">
+        <span class="scroll-hint">SCROLL · NEXT FRAME ↓</span>
+        <span class="hero-stamp">MASHahir</span>
+      </div>
+    </section>
+
+    <!-- ============================================
+         COLLECTION — Contact sheet
+         ============================================ -->
+    <section class="collection section" id="collection">
+      <header class="section-head">
+        <div>
+          <span class="section-kicker">ROLL ۰۱ — CONTACT SHEET</span>
+          <h2 class="section-title">
+            مجموعه‌ی<br>
+            <em>امسال.</em>
+          </h2>
+        </div>
+        <p class="section-note">
+          هر فریم، یک انتخاب.<br>
+          فریم موردعلاقه‌ات را انتخاب کن.
+        </p>
+      </header>
+
+      <div class="toolbar">
+        <div class="filters">
+          <button class="filter active" data-category="همه">همه</button>
+          <button class="filter" data-category="انگشتر">انگشتر</button>
+          <button class="filter" data-category="گردنبند">گردنبند</button>
+          <button class="filter" data-category="دستبند">دستبند</button>
+          <button class="filter" data-category="گوشواره">گوشواره</button>
+        </div>
+
+        <label class="search">
+          <span aria-hidden="true">⌕</span>
+          <input id="search-input" type="search"
+                 placeholder="جست‌وجو در نگاتیو…"
+                 aria-label="جست‌وجوی محصولات">
+        </label>
+      </div>
+
+      <div class="product-grid" id="product-grid"></div>
+
+      <p class="empty-message" id="empty-message" hidden>
+        ◉ فریمی با این اسم پیدا نشد.
+      </p>
+
+      <footer class="roll-footer">
+        <span>END OF ROLL · 20 FRAMES</span>
+        <span class="roll-bar" aria-hidden="true"></span>
+        <span>CONTINUED →</span>
+      </footer>
+    </section>
+
+    <!-- ============================================
+         STORY — Darkroom note
+         ============================================ -->
+    <section class="story section" id="story">
+      <div class="story-grid">
+        <figure class="story-photo">
+          <div class="photo-frame">
+            <img src="Logo1.png" alt="پرتره‌ی مشاهیر"
+                 onerror="this.style.opacity='0'">
+            <span class="tape tape-tl" aria-hidden="true"></span>
+            <span class="tape tape-br" aria-hidden="true"></span>
+          </div>
+          <figcaption>◉ نگاتیو ۰۲ — دارک‌روم مشاهیر</figcaption>
+        </figure>
+
+        <div class="story-note">
+          <span class="section-kicker">ROLL ۰۲ — DARKROOM NOTES</span>
+          <h2 class="section-title">
+            ظهور،<br>
+            در <em>آرامش.</em>
+          </h2>
+
+          <p>
+            ما به طلایی باور داریم که سال‌ها بماند؛ با پوست و روزهایت
+            بسازد و هر بار پوشیدنش حس تازه‌ای بدهد. هر قطعه در کارگاه
+            ما با دست ساخته می‌شود، با حوصله — چون انتخابِ تو، ارزشِ
+            وقت گذاشتن دارد.
+          </p>
+
+          <p>
+            مثل ظهور یک نگاتیو در تاریکی؛ چیزی که ارزش دیدن دارد،
+            زمان می‌خواهد. ما این زمان را به طلا می‌دهیم.
+          </p>
+
+          <div class="story-sig">
+            <span class="sig-stamp">MASHahir</span>
+            <span class="sig-name">— مشاهیر · اهواز</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         FIND — Film canister label
+         ============================================ -->
+    <section class="find section" id="find">
+      <header class="section-head">
+        <div>
+          <span class="section-kicker">ROLL ۰۳ — FIND US</span>
+          <h2 class="section-title">
+            پیدا کن<br>
+            <em>ما را.</em>
+          </h2>
+        </div>
+        <p class="section-note">
+          آدرس، ساعت، ارتباط.<br>
+          همه چیز روی برچسب.
+        </p>
+      </header>
+
+      <div class="find-layout">
+        <div class="canister">
+          <div class="canister-top">
+            <span class="canister-brand">MASHahir</span>
+            <span class="canister-iso">ISO 400</span>
+          </div>
+
+          <div class="canister-body">
+            <div class="find-row">
+              <span class="find-num">۰۱</span>
+              <div>
+                <span class="find-label">آدرس</span>
+                <p>اهواز، گلستان،<br>نبش خیابان دی</p>
+              </div>
+            </div>
+            <div class="find-row">
+              <span class="find-num">۰۲</span>
+              <div>
+                <span class="find-label">ساعت</span>
+                <p>شنبه — پنج‌شنبه<br>۱۰:۰۰ تا ۲۱:۰۰</p>
+              </div>
+            </div>
+            <div class="find-row">
+              <span class="find-num">۰۳</span>
+              <div>
+                <span class="find-label">ارتباط</span>
+                <p dir="ltr" style="text-align:right;unicode-bidi:isolate;">@mashahirgold</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="canister-actions">
+            <a class="btn btn-amber"
+               href="https://www.google.com/maps/search/?api=1&query=Ahvaz%20Golestan%20Dey%20Street"
+               target="_blank" rel="noopener noreferrer">
+              مسیریابی <span aria-hidden="true">↗</span>
+            </a>
+            <a class="btn btn-outline"
+               href="https://www.instagram.com/mashahirgold/"
+               target="_blank" rel="noopener noreferrer">
+              اینستاگرام <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="map-frame">
+          <div class="map-bar">
+            <span class="meta">LOCATION · AHVAZ</span>
+            <span class="meta">LIVE ◉</span>
+          </div>
+          <iframe
+            title="نقشه‌ی مشاهیر در اهواز"
+            src="https://www.google.com/maps?q=Ahvaz%20Golestan%20Dey%20Street&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <span class="map-stamp">GOLESTAN</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span class="brand-text">مشاهیر</span>
+    <span class="footer-meta">AHVAZ · GOLESTAN · ROLL ۱۴۰۴</span>
+    <span class="footer-stamp">◉ END</span>
+  </footer>
+</body>
+</html>
